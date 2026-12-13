@@ -99,4 +99,6 @@ American spelling in all teaching prose — behavior, modeling, summarize, cente
 
 formal-language (if installed) governs chat and report register session-wide and composes with this skill; this skill is self-contained and does not require it.
 
+socratic-math-tutoring (if installed) takes precedence during a tutoring session: do not write out the full derivation there; the tutor skill decides what is shown. This skill governs written notes that the learner requests after the session.
+
 source-access-honesty (if installed) governs citing and verifying the external sources the prose leans on — invoke it whenever the teaching text quotes, cites, or claims fidelity to a paper, blog post, or docs page.
